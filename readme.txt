@@ -3,7 +3,7 @@ Contributors: strangerstudios
 Tags: memberships, registration, pmpro, paid memberships pro, signup
 Requires at least: 5.4
 Tested up to: 7.1
-Stable tag: 1.2.3
+Stable tag: 1.2.4
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -35,6 +35,13 @@ Add a sign up form to a post/widget/page using a shortcode:
 Please post it in the issues section of GitHub and we'll fix it as soon as we can. Thanks for helping. https://github.com/strangerstudios/pmpro-signup-shortcode/issues
 
 == Changelog ==
+= 1.2.4 - 2026-12-07 =
+* ENHANCEMENT: The default "Register For" signup form title is now translatable. #83 (@dparker1005)
+* BUG FIX: Fixed an issue where a "1" was shown above the signup form when the intro attribute was set to true. #79 (@dparker1005)
+* BUG FIX: Fixed an issue where using a level name in the level attribute did not pass the correct level to checkout. #80 (@dparker1005)
+* BUG FIX: Fixed an issue where the redirect and referrer from the signup form were lost when checkout needed more than one step. #81 (@dparker1005)
+* BUG FIX: Fixed an issue where the saved signup form referrer was cleared when the member later checked out without using a signup form. #82 (@dparker1005)
+
 = 1.2.3 - 2026-11-19 =
 * ENHANCEMENT: Added a Show Password toggle to the signup form. #78 (@dparker1005)
 
