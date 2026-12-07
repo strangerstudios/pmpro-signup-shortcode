@@ -2,17 +2,17 @@
 # This file is distributed under the GPL-3.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - Signup Shortcode & Block 1.2.3\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-19T15:59:05+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-07T20:30:27+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Signup Shortcode & Block 1.2.4\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-signup-shortcode\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #: pmpro-signup-shortcode.php:65
 #, php-format
@@ -27,6 +27,7 @@ msgstr "Password: %s, Email: %s"
 #: pmpro-signup-shortcode.php:189
 #: pmpro-signup-shortcode.php:195
 #: pmpro-signup-shortcode.php:196
+#: pmpro-signup-shortcode.php:203
 msgid "Sign Up Now"
 msgstr "Sign Up Now"
 
@@ -39,6 +40,7 @@ msgstr "Sign Up Now"
 #: pmpro-signup-shortcode.php:347
 #: pmpro-signup-shortcode.php:353
 #: pmpro-signup-shortcode.php:354
+#: pmpro-signup-shortcode.php:360
 msgid "&#91;pmpro_signup&#93; Admin Only Shortcode Alert: You are logged in as an administrator and already have the membership level specified."
 msgstr "&#91;pmpro_signup&#93; Admin Only Shortcode Alert: You are logged in as an administrator and already have the membership level specified."
 
@@ -63,6 +65,8 @@ msgstr "You are logged in as <strong>%s</strong>. If you would like to use a dif
 #: pmpro-signup-shortcode.php:462
 #: pmpro-signup-shortcode.php:463
 #: pmpro-signup-shortcode.php:464
+#: pmpro-signup-shortcode.php:469
+#: pmpro-signup-shortcode.php:470
 msgid "Username"
 msgstr "Username"
 
@@ -80,6 +84,8 @@ msgstr "Username"
 #: pmpro-signup-shortcode.php:471
 #: pmpro-signup-shortcode.php:472
 #: pmpro-signup-shortcode.php:473
+#: pmpro-signup-shortcode.php:478
+#: pmpro-signup-shortcode.php:479
 msgid "Password"
 msgstr "Password"
 
@@ -88,8 +94,6 @@ msgstr "Password"
 #: pmpro-signup-shortcode.php:344
 #: pmpro-signup-shortcode.php:355
 #: pmpro-signup-shortcode.php:356
-#: blocks/build/pmpro-signup-block/index.js:1
-#: blocks/src/pmpro-signup-block/edit.js:97
 #: pmpro-signup-shortcode.php:446
 #: pmpro-signup-shortcode.php:447
 #: pmpro-signup-shortcode.php:462
@@ -100,6 +104,10 @@ msgstr "Password"
 #: pmpro-signup-shortcode.php:481
 #: pmpro-signup-shortcode.php:515
 #: pmpro-signup-shortcode.php:516
+#: pmpro-signup-shortcode.php:521
+#: pmpro-signup-shortcode.php:522
+#: blocks/build/pmpro-signup-block/index.js:1
+#: blocks/src/pmpro-signup-block/edit.js:97
 msgid "Confirm Password"
 msgstr "Confirm Password"
 
@@ -118,6 +126,8 @@ msgstr "Confirm Password"
 #: pmpro-signup-shortcode.php:489
 #: pmpro-signup-shortcode.php:523
 #: pmpro-signup-shortcode.php:524
+#: pmpro-signup-shortcode.php:529
+#: pmpro-signup-shortcode.php:530
 msgid "E-mail Address"
 msgstr "E-mail Address"
 
@@ -136,6 +146,8 @@ msgstr "E-mail Address"
 #: pmpro-signup-shortcode.php:497
 #: pmpro-signup-shortcode.php:531
 #: pmpro-signup-shortcode.php:532
+#: pmpro-signup-shortcode.php:537
+#: pmpro-signup-shortcode.php:538
 msgid "Confirm E-mail"
 msgstr "Confirm E-mail"
 
@@ -147,6 +159,7 @@ msgstr "Confirm E-mail"
 #: pmpro-signup-shortcode.php:514
 #: pmpro-signup-shortcode.php:520
 #: pmpro-signup-shortcode.php:555
+#: pmpro-signup-shortcode.php:561
 msgid "Full Name"
 msgstr "Full Name"
 
@@ -158,6 +171,7 @@ msgstr "Full Name"
 #: pmpro-signup-shortcode.php:515
 #: pmpro-signup-shortcode.php:521
 #: pmpro-signup-shortcode.php:556
+#: pmpro-signup-shortcode.php:562
 msgid "LEAVE THIS BLANK"
 msgstr "LEAVE THIS BLANK"
 
@@ -172,6 +186,7 @@ msgstr "LEAVE THIS BLANK"
 #: pmpro-signup-shortcode.php:562
 #: pmpro-signup-shortcode.php:568
 #: pmpro-signup-shortcode.php:603
+#: pmpro-signup-shortcode.php:609
 msgid "Log In"
 msgstr "Log In"
 
@@ -186,6 +201,7 @@ msgstr "Log In"
 #: pmpro-signup-shortcode.php:619
 #: pmpro-signup-shortcode.php:625
 #: pmpro-signup-shortcode.php:660
+#: pmpro-signup-shortcode.php:666
 msgid "View Documentation"
 msgstr "View Documentation"
 
@@ -200,6 +216,7 @@ msgstr "View Documentation"
 #: pmpro-signup-shortcode.php:619
 #: pmpro-signup-shortcode.php:625
 #: pmpro-signup-shortcode.php:660
+#: pmpro-signup-shortcode.php:666
 msgid "Docs"
 msgstr "Docs"
 
@@ -214,6 +231,7 @@ msgstr "Docs"
 #: pmpro-signup-shortcode.php:620
 #: pmpro-signup-shortcode.php:626
 #: pmpro-signup-shortcode.php:661
+#: pmpro-signup-shortcode.php:667
 msgid "Visit Customer Support Forum"
 msgstr "Visit Customer Support Forum"
 
@@ -228,6 +246,7 @@ msgstr "Visit Customer Support Forum"
 #: pmpro-signup-shortcode.php:620
 #: pmpro-signup-shortcode.php:626
 #: pmpro-signup-shortcode.php:661
+#: pmpro-signup-shortcode.php:667
 msgid "Support"
 msgstr "Support"
 
@@ -259,12 +278,12 @@ msgid "Paid Memberships Pro - Signup Shortcode Add On"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: pmpro-signup-shortcode.php
+#: pmpro-signup-shortcode.php:7
 msgid "https://www.paidmembershipspro.com/add-ons/pmpro-signup-shortcode/"
 msgstr ""
 
 #. Author of the plugin
-#: pmpro-signup-shortcode.php
+#: pmpro-signup-shortcode.php:13
 #: blocks/build/pmpro-signup-block/index.js:1
 #: blocks/src/pmpro-signup-block/edit.js:140
 msgid "Paid Memberships Pro"
@@ -288,6 +307,7 @@ msgstr ""
 #: pmpro-signup-shortcode.php:178
 #: pmpro-signup-shortcode.php:184
 #: pmpro-signup-shortcode.php:185
+#: pmpro-signup-shortcode.php:192
 msgid "Paid Memberships Pro must be installed to use the pmpro_signup shortcode."
 msgstr ""
 
@@ -299,17 +319,17 @@ msgid "I agree to the <a href=\"%s\" target=\"_blank\">%s</a>"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-signup-shortcode.php
+#: pmpro-signup-shortcode.php:9
 msgid "Embed signup forms anywhere on your WordPress site. Designed to simplify membership registration, especially for free levels."
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-signup-shortcode.php
+#: pmpro-signup-shortcode.php:15
 msgid "https://www.paidmembershipspro.com"
 msgstr ""
 
 #. Plugin Name of the plugin
-#: pmpro-signup-shortcode.php
+#: pmpro-signup-shortcode.php:5
 msgid "Paid Memberships Pro - Signup Shortcode & Block"
 msgstr ""
 
@@ -327,6 +347,7 @@ msgstr ""
 #: pmpro-signup-shortcode.php:344
 #: pmpro-signup-shortcode.php:350
 #: pmpro-signup-shortcode.php:351
+#: pmpro-signup-shortcode.php:357
 msgid "&#91;pmpro_signup&#93; Admin Only Shortcode Alert: No membership level specified."
 msgstr ""
 
@@ -336,6 +357,7 @@ msgstr ""
 #: pmpro-signup-shortcode.php:351
 #: pmpro-signup-shortcode.php:357
 #: pmpro-signup-shortcode.php:358
+#: pmpro-signup-shortcode.php:364
 #, php-format
 msgid "&#91;pmpro_signup&#93; Admin Only Shortcode Alert: The membership level specified is not valid. (ID:%s)"
 msgstr ""
@@ -347,6 +369,7 @@ msgstr ""
 #: pmpro-signup-shortcode.php:445
 #: pmpro-signup-shortcode.php:451
 #: pmpro-signup-shortcode.php:452
+#: pmpro-signup-shortcode.php:458
 #, php-format
 msgid "You are logged in as <strong>%1$s</strong>. If you would like to use a different account for this membership, <a href=\"%2$s\">log out now</a>."
 msgstr ""
@@ -529,6 +552,7 @@ msgstr ""
 #: pmpro-signup-shortcode.php:355
 #: pmpro-signup-shortcode.php:361
 #: pmpro-signup-shortcode.php:362
+#: pmpro-signup-shortcode.php:368
 msgid "&#91;pmpro_signup&#93; Admin Only Shortcode Alert: None of the membership levels specified are valid."
 msgstr ""
 
@@ -537,6 +561,7 @@ msgstr ""
 #: pmpro-signup-shortcode.php:358
 #: pmpro-signup-shortcode.php:364
 #: pmpro-signup-shortcode.php:365
+#: pmpro-signup-shortcode.php:371
 msgid "You already have all of the available memberships."
 msgstr ""
 
@@ -545,6 +570,7 @@ msgstr ""
 #: pmpro-signup-shortcode.php:410
 #: pmpro-signup-shortcode.php:416
 #: pmpro-signup-shortcode.php:417
+#: pmpro-signup-shortcode.php:423
 msgid "Membership Level"
 msgstr ""
 
@@ -553,14 +579,26 @@ msgstr ""
 #: pmpro-signup-shortcode.php:420
 #: pmpro-signup-shortcode.php:426
 #: pmpro-signup-shortcode.php:427
+#: pmpro-signup-shortcode.php:433
 msgid "Current Level"
 msgstr ""
 
 #: pmpro-signup-shortcode.php:478
 #: pmpro-signup-shortcode.php:503
+#: pmpro-signup-shortcode.php:484
+#: pmpro-signup-shortcode.php:509
 msgid "Show Password"
 msgstr ""
 
 #: pmpro-signup-shortcode.php:498
+#: pmpro-signup-shortcode.php:504
 msgid "Hide Password"
+msgstr ""
+
+#. translators: %s: Membership level name
+#. translators: %s: Site name
+#: pmpro-signup-shortcode.php:292
+#: pmpro-signup-shortcode.php:295
+#, php-format
+msgid "Register For %s"
 msgstr ""
