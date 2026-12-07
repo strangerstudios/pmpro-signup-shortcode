@@ -324,12 +324,9 @@ function pmprosus_signup_shortcode( $atts, $content=null, $code="" ) {
 	}
 	// phpcs:enable WordPress.Security.NonceVerification.Recommended
 
-	// In multi-level mode, suppress per-level UI (custom fields) and bool-true intro. Custom intro strings still render.
+	// In multi-level mode, suppress per-level UI (custom fields).
 	if ( $levels !== null ) {
 		$custom_fields = false;
-		if ( $intro === true ) {
-			$intro = false;
-		}
 	}
 
 	// treat this page load as a checkout
@@ -403,7 +400,7 @@ function pmprosus_signup_shortcode( $atts, $content=null, $code="" ) {
 							<input type="hidden" id="pmpro_signup_shortcode" name="pmpro_signup_shortcode" value="1" />
 							<?php do_action( 'pmpro_signup_form_before_fields' ); ?>
 							<div class="<?php echo esc_attr( pmpro_get_element_class( 'pmpro_form_fields' ) ); ?>">
-								<?php if ( ! empty( $intro ) ) { ?>
+								<?php if ( ! empty( $intro ) && is_string( $intro ) ) { // A boolean true intro has no text to show. ?>
 									<div class="<?php echo esc_attr( pmpro_get_element_class( 'pmpro_form_fields-description' ) ); ?>">
 										<?php echo wp_kses_post( wpautop($intro) ); ?>
 									</div>
