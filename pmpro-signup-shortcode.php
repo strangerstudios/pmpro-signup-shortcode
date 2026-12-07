@@ -324,12 +324,9 @@ function pmprosus_signup_shortcode( $atts, $content=null, $code="" ) {
 	}
 	// phpcs:enable WordPress.Security.NonceVerification.Recommended
 
-	// In multi-level mode, suppress per-level UI (custom fields) and bool-true intro. Custom intro strings still render.
+	// In multi-level mode, suppress per-level UI (custom fields).
 	if ( $levels !== null ) {
 		$custom_fields = false;
-		if ( $intro === true ) {
-			$intro = false;
-		}
 	}
 
 	// treat this page load as a checkout
