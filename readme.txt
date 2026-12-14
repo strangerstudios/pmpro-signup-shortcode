@@ -1,7 +1,7 @@
 === Paid Memberships Pro - Signup Shortcode & Block ===
 Contributors: strangerstudios
 Tags: memberships, registration, pmpro, paid memberships pro, signup
-Requires at least: 5.4
+Requires at least: 6.6
 Tested up to: 7.1
 Stable tag: 1.2.4
 License: GPLv3
